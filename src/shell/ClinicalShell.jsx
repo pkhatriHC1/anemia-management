@@ -71,7 +71,7 @@ export function ClinicalShell({ screen, onNavigate, onOpenAssistant, children })
       />
       <Sidebar ariaLabel="ClinicalIQ navigation" persistKey="hc1-clinicaliq-sidebar">
         <Sidebar.Header brand="ClinicalIQ" />
-        <Sidebar.Section title="Anemia">
+        <Sidebar.Section>
           <Sidebar.Item
             icon={<ClipboardList />}
             label="Patient worklist"
